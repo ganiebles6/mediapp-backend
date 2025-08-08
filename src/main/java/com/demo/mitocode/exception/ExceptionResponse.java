@@ -1,0 +1,48 @@
+package com.demo.mitocode.exception;
+
+import java.time.LocalDateTime;
+
+public class ExceptionResponse {
+
+	private LocalDateTime fecha;
+	private String mensaje;
+	private String descripcion;
+	
+	public ExceptionResponse() {
+		
+		
+	}
+	
+	public ExceptionResponse(LocalDateTime fecha, String mensaje, String descripcion) {
+		super();
+		this.fecha = fecha;
+		this.mensaje = mensaje;
+		this.descripcion = descripcion;
+	}
+
+	public LocalDateTime getFecha() {
+		return fecha;
+	}
+
+	public void setFecha(LocalDateTime fecha) {
+		this.fecha = fecha;
+	}
+
+	public String getMensaje() {
+		return mensaje;
+	}
+
+	public void setMensaje(String mensaje) {
+		this.mensaje = mensaje;
+	}
+
+	public String getDescripcion() {
+		return descripcion;
+	}
+
+	public void setDescripcion(String descripcion) {
+		this.descripcion = descripcion;
+	}
+	
+	
+}
