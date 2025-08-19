@@ -1,8 +1,11 @@
 package com.demo.mitocode.controller;
 
+import java.util.List;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -22,6 +25,12 @@ public class RolController {
 	public ResponseEntity<Rol> save(@RequestBody Rol rol) throws Exception {
 		Rol nuevo = service.registrar(rol);
 		return new ResponseEntity<>(nuevo, HttpStatus.CREATED);
+	}
+	
+	@GetMapping("/getAll")
+	public ResponseEntity<List<Rol>> getAll() throws Exception {
+		List<Rol> lista = service.listar();
+		return new ResponseEntity<>(lista, HttpStatus.OK);
 	}
 
 }

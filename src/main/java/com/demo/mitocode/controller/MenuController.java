@@ -77,6 +77,7 @@ public class MenuController {
 		destino.setFechaModificacion(LocalDateTime.now());
 		destino.setUrl(origen.getUrl());
 		destino.setIcono(origen.getIcono());
+		destino.setRoles(origen.getRoles());
 	}
 
 }

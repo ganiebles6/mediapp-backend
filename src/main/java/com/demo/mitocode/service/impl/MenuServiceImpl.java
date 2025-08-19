@@ -20,5 +20,6 @@ public class MenuServiceImpl extends CrudServiceImpl<Menu, Integer> implements I
 		// TODO Auto-generated method stub
 		return repo;
 	}
+	
 
 }
